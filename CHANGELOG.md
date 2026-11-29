@@ -1,3 +1,26 @@
+# 1.1.1
+
+## New
+
+### SmartTV+
+- **Consoles work on SmartTV+ TVs, phones and projectors.** Plug the AV cord in as usual. While a console is plugged in, SmartTV+ hands over that screen and its speaker; the channel keeps playing on your other TVs and comes back when you unplug. Neither mod needs the other.
+
+### Capture sources
+- **Support for capture source cores**, which show your desktop (and its sound, or one app's) on a TV like a cart. These cores aren't included with VEmu yet.
+
+### Special games
+- Games with these hashes now have something special:
+  - PlayStation, data track (Track 1) SHA-1 `ffaf61f133414dd8f8b3dfc4164c9981f6c73761`
+
+### Settings
+- Changed Verbose Log > **Debug log** (Settings > Debug log, or `debug_log` in settings.ini): Off, Debug, or Debug + special.
+
+## Fixed
+- PS3 games (RPCS3) no longer crash right after booting.
+- A console whose emulator fails to start now gives up after a few seconds, instead of loading forever.
+- UE4SS.log no longer fills up with the same line over and over while a TV sits still.
+- If one of VEmu's TV hooks runs into an error, it's now logged instead of breaking other mods' hooks.
+
 # 1.1.0
 
 ## New
